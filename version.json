@@ -11,8 +11,12 @@
   "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.3",
   "releaseNotes": "LYRIXA 0.0.3",
   "whatsNew": [
-    "LYRIXA 0.0.3 update"
+    "Download ঠিক"
   ],
-  "removed": [],
-  "better": []
+  "removed": [
+    "কিছু বাদ পড়েনি"
+  ],
+  "better": [
+    "সরাসরি মোবাইলে"
+  ]
 }
