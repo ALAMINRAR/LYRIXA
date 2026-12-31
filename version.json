@@ -11,12 +11,12 @@
   "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.4",
   "releaseNotes": "LYRIXA 0.0.4",
   "whatsNew": [
-    "Download ঠিক"
+    "source swipe"
   ],
   "removed": [
-    "কিছু বাদ পড়েনি"
+    "big panel"
   ],
   "better": [
-    "সরাসরি মোবাইলে"
+    "header blend"
   ]
 }
