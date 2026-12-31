@@ -1,27 +1,18 @@
 {
   "appName": "LYRIXA",
-  "version": "0.0.2",
-  "versionName": "0.0.2",
-  "versionCode": 2,
-  "tag": "0.0.2",
-  "apk": "LYRIXA-0.0.2.apk",
+  "version": "0.0.3",
+  "versionName": "0.0.3",
+  "versionCode": 3,
+  "tag": "0.0.3",
+  "apk": "LYRIXA-0.0.3.apk",
   "size": "103 MB",
-  "apkUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.2/LYRIXA-0.0.2.apk",
-  "downloadUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.2/LYRIXA-0.0.2.apk",
-  "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.2",
-  "releaseNotes": "LYRIXA 0.0.2",
+  "apkUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.3/LYRIXA-0.0.3.apk",
+  "downloadUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.3/LYRIXA-0.0.3.apk",
+  "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.3",
+  "releaseNotes": "LYRIXA 0.0.3",
   "whatsNew": [
-    "উপরে ⋮ চাপলে History, Stats, Listen Together পাশাপাশি আসে",
-    "Download ঠিক করা হয়েছে",
-    "About সুন্দর করা হয়েছে"
+    "LYRIXA 0.0.3 update"
   ],
-  "removed": [
-    "Follow Developer",
-    "Support",
-    "Community"
-  ],
-  "better": [
-    "মেনু আগের চেয়ে সুন্দর",
-    "গান ডাউনলোড সরাসরি মোবাইলে"
-  ]
+  "removed": [],
+  "better": []
 }
