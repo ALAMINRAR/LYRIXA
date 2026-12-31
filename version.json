@@ -1,10 +1,12 @@
 {
-  "appName": "LYRIXA",
-  "version": "0.0.1",
-  "versionCode": 1,
-  "tag": "0.0.1",
-  "apk": "LYRIXA-0.0.1.apk",
-  "downloadUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.1/LYRIXA-0.0.1.apk",
-  "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.1",
-  "releaseNotes": "LYRIXA 0.0.1"
+	"appName": "LYRIXA",
+	"version": "0.0.1",
+	"versionCode": 1,
+	"tag": "0.0.1",
+	"apk": "LYRIXA-0.0.1.apk",
+	"apkUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.1/LYRIXA-0.0.1.apk",
+	"downloadUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.1/LYRIXA-0.0.1.apk",
+	"releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.1",
+	"releaseNotes": "LYRIXA 0.0.1",
+	"whatsNew": []
 }
