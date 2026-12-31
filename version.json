@@ -10,7 +10,18 @@
   "downloadUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.2/LYRIXA-0.0.2.apk",
   "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.2",
   "releaseNotes": "LYRIXA 0.0.2",
-  "whatsNew": [],
-  "removed": [],
-  "better": []
+  "whatsNew": [
+    "উপরে ⋮ চাপলে History, Stats, Listen Together পাশাপাশি আসে",
+    "Download ঠিক করা হয়েছে",
+    "About সুন্দর করা হয়েছে"
+  ],
+  "removed": [
+    "Follow Developer",
+    "Support",
+    "Community"
+  ],
+  "better": [
+    "মেনু আগের চেয়ে সুন্দর",
+    "গান ডাউনলোড সরাসরি মোবাইলে"
+  ]
 }
