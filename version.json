@@ -1,22 +1,93 @@
 {
   "appName": "LYRIXA",
-  "version": "0.0.5",
-  "versionName": "0.0.5",
-  "versionCode": 5,
-  "tag": "0.0.5",
-  "apk": "LYRIXA-0.0.5.apk",
-  "size": "103 MB",
-  "apkUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.5/LYRIXA-0.0.5.apk",
-  "downloadUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.5/LYRIXA-0.0.5.apk",
-  "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.5",
-  "releaseNotes": "LYRIXA 0.0.5",
+  "version": "0.0.4",
+  "versionName": "0.0.4",
+  "versionCode": 70,
+  "tag": "0.0.4",
+  "apk": "LYRIXA-0.0.4.apk",
+  "apkUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.4/LYRIXA-0.0.4.apk",
+  "downloadUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/download/0.0.4/LYRIXA-0.0.4.apk",
+  "releaseUrl": "https://github.com/ALAMINRAR/LYRIXA/releases/tag/0.0.4",
+  "releaseNotes": "LYRIXA 0.0.4",
+  "size": "126 MB",
   "whatsNew": [
-    "source swipe"
+    "Spotify login এখন Spotify পেজের ভিতরেই, login-এর পর Spotify home থাকে",
+    "Library-তে Local, YouTube, Spotify তিনটাতেই একই পেজ, হলুদ অংশে নিজের গান, সবুজ অংশে নিজের playlist",
+    "Local গান খোঁজা, সাজানো আর সম্প্রতি শোনা গান",
+    "উপরে শুধু সোর্স ছবি আর LYRIXA, পিছনে বাড়তি রঙ নাই, লেখার রঙ সোর্সের রঙ"
   ],
   "removed": [
-    "big panel"
+    "নিচের বাড়তি Home, Search, Your Library, Get App বার বাদ",
+    "LYRIXA-র নিচের বাড়তি লেখা বাদ",
+    "আলাদা পেজ উপরে বসানো বাদ"
   ],
   "better": [
-    "header blend"
-  ]
+    "এই নতুন version-এ অনেক bug আছে, পরের update-এ হয়তো ঠিক করা হবে",
+    "Bug নিয়ে ব্যবহার করতে না চাইলে বারবার Next Time দিয়ে রেখে দাও",
+    "নতুনত্ব চাইলে এই version-এ যেতে পারো",
+    "Spotify, YouTube Music আর Local এক অ্যাপেই ফ্রি, আগের চেয়ে সুন্দর আর সহজ",
+    "login বারবার লাগবে না, যেখানে ছিলা সেখান থেকে আসবে"
+  ],
+  "tabsByFrom": {
+    "1": {
+      "whatsNew": [
+        "Spotify login এখন Spotify পেজের ভিতরেই, login-এর পর Spotify home থাকে",
+        "Library-তে Local, YouTube, Spotify তিনটাতেই একই পেজ, হলুদ অংশে নিজের গান, সবুজ অংশে নিজের playlist",
+        "Local গান খোঁজা, সাজানো আর সম্প্রতি শোনা গান",
+        "উপরে শুধু সোর্স ছবি আর LYRIXA, পিছনে বাড়তি রঙ নাই, লেখার রঙ সোর্সের রঙ"
+      ],
+      "removed": [
+        "নিচের বাড়তি Home, Search, Your Library, Get App বার বাদ",
+        "LYRIXA-র নিচের বাড়তি লেখা বাদ",
+        "আলাদা পেজ উপরে বসানো বাদ"
+      ],
+      "better": [
+        "এই নতুন version-এ অনেক bug আছে, পরের update-এ হয়তো ঠিক করা হবে",
+        "Bug নিয়ে ব্যবহার করতে না চাইলে বারবার Next Time দিয়ে রেখে দাও",
+        "নতুনত্ব চাইলে এই version-এ যেতে পারো",
+        "Spotify, YouTube Music আর Local এক অ্যাপেই ফ্রি, আগের চেয়ে সুন্দর আর সহজ",
+        "login বারবার লাগবে না, যেখানে ছিলা সেখান থেকে আসবে"
+      ]
+    },
+    "2": {
+      "whatsNew": [
+        "Spotify login এখন Spotify পেজের ভিতরেই, login-এর পর Spotify home থাকে",
+        "Library-তে Local, YouTube, Spotify তিনটাতেই একই পেজ, হলুদ অংশে নিজের গান, সবুজ অংশে নিজের playlist",
+        "Local গান খোঁজা, সাজানো আর সম্প্রতি শোনা গান",
+        "উপরে শুধু সোর্স ছবি আর LYRIXA, পিছনে বাড়তি রঙ নাই, লেখার রঙ সোর্সের রঙ"
+      ],
+      "removed": [
+        "নিচের বাড়তি Home, Search, Your Library, Get App বার বাদ",
+        "LYRIXA-র নিচের বাড়তি লেখা বাদ",
+        "আলাদা পেজ উপরে বসানো বাদ"
+      ],
+      "better": [
+        "এই নতুন version-এ অনেক bug আছে, পরের update-এ হয়তো ঠিক করা হবে",
+        "Bug নিয়ে ব্যবহার করতে না চাইলে বারবার Next Time দিয়ে রেখে দাও",
+        "নতুনত্ব চাইলে এই version-এ যেতে পারো",
+        "Spotify, YouTube Music আর Local এক অ্যাপেই ফ্রি, আগের চেয়ে সুন্দর আর সহজ",
+        "login বারবার লাগবে না, যেখানে ছিলা সেখান থেকে আসবে"
+      ]
+    },
+    "3": {
+      "whatsNew": [
+        "Spotify login এখন Spotify পেজের ভিতরেই, login-এর পর Spotify home থাকে",
+        "Library-তে Local, YouTube, Spotify তিনটাতেই একই পেজ, হলুদ অংশে নিজের গান, সবুজ অংশে নিজের playlist",
+        "Local গান খোঁজা, সাজানো আর সম্প্রতি শোনা গান",
+        "উপরে শুধু সোর্স ছবি আর LYRIXA, পিছনে বাড়তি রঙ নাই, লেখার রঙ সোর্সের রঙ"
+      ],
+      "removed": [
+        "নিচের বাড়তি Home, Search, Your Library, Get App বার বাদ",
+        "LYRIXA-র নিচের বাড়তি লেখা বাদ",
+        "আলাদা পেজ উপরে বসানো বাদ"
+      ],
+      "better": [
+        "এই নতুন version-এ অনেক bug আছে, পরের update-এ হয়তো ঠিক করা হবে",
+        "Bug নিয়ে ব্যবহার করতে না চাইলে বারবার Next Time দিয়ে রেখে দাও",
+        "নতুনত্ব চাইলে এই version-এ যেতে পারো",
+        "Spotify, YouTube Music আর Local এক অ্যাপেই ফ্রি, আগের চেয়ে সুন্দর আর সহজ",
+        "login বারবার লাগবে না, যেখানে ছিলা সেখান থেকে আসবে"
+      ]
+    }
+  }
 }
